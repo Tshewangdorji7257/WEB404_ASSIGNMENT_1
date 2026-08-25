@@ -779,3 +779,23 @@ The scan results were analysed to understand their potential security impact and
 
 The also demonstrated that automated vulnerability scanning is useful for identifying potential weaknesses but that the results must be manually reviewed and verified. Nikto should therefore be used as part of a broader vulnerability assessment and web application security testing process.
 
+# References
+
+1. Sullo, C., & Lodge, D. (2026). *Nikto: Web server scanner*. GitHub.
+   [https://github.com/sullo/nikto](https://github.com/sullo/nikto)
+
+2. Sullo, C., & Lodge, D. (2026). *Basic testing*. Nikto Wiki.
+   [https://github.com/sullo/nikto/wiki/Basic-Testing](https://github.com/sullo/nikto/wiki/Basic-Testing)
+
+3. OWASP Foundation. (2026). *HTTP headers cheat sheet*. OWASP Cheat Sheet Series.
+   [https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html)
+
+4. MITRE. (n.d.). *CWE-530: Exposure of backup file*. Common Weakness Enumeration.
+   [https://cwe.mitre.org/data/definitions/530.html](https://cwe.mitre.org/data/definitions/530.html)
+
+5. MDN Web Docs. (n.d.). *Access-Control-Allow-Origin*. Mozilla.
+   [https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Access-Control-Allow-Origin](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Access-Control-Allow-Origin)
+
+6. PortSwigger. (n.d.). *Robots.txt file*. Web Security Academy.
+   [https://portswigger.net/kb/issues/00600600_robots-txt-file](https://portswigger.net/kb/issues/00600600_robots-txt-file)
+
